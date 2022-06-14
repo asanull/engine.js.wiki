@@ -7,3 +7,5 @@
   Welcome to the engine.js wiki
   <br><br>
 </h1>
+
+### [engine functions](https://github.com/asanull/engine.js/wiki/engine-functions)
