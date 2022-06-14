@@ -8,4 +8,6 @@
   <br><br>
 </h1>
 
-### - [engine functions](https://github.com/asanull/engine.js/wiki/engine-functions)
+### [engine functions](https://github.com/asanull/engine.js/wiki/engine-functions)
+  - [engine.load()](https://github.com/asanull/engine.js/wiki/engine-functions#engineload)
+  - [engine.getKey()](https://github.com/asanull/engine.js/wiki/engine-functions#enginegetkey)
