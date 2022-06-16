@@ -8,8 +8,8 @@
   <br><br>
 </h1>
 
-### [engine functions](https://github.com/asanull/engine.js/wiki/engine-functions)
-  - [engine.load()](https://github.com/asanull/engine.js/wiki/engine-functions#engineload)
-  - [engine.add()](https://github.com/asanull/engine.js/wiki/engine-functions#engineadd)
-  - [engine.object()](https://github.com/asanull/engine.js/wiki/engine-functions#engineobject)
-  - [engine.getKey()](https://github.com/asanull/engine.js/wiki/engine-functions#enginegetkey)
+
+### [engine.add()](https://github.com/asanull/engine.js/wiki/engine.add)
+### [engine.getKey()](https://github.com/asanull/engine.js/wiki/engine.getkey)
+### [engine.load()](https://github.com/asanull/engine.js/wiki/engine.load)
+### [engine.object()](https://github.com/asanull/engine.js/wiki/engine.object)
