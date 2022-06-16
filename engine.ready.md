@@ -18,14 +18,12 @@ engine.ready.callback = () => {
 
 # engine.ready.scene || camera
 
-These resolves are designed primarily to allow the renderer to wait until there is both a scene and camera before attempting to render to the canvas.
+These resolves are designed primarily to allow the renderer to await until there is both a scene and camera before attempting to render to the canvas.
 
 ### Usage as follows:
 ```js
 // (parameter) resolve: (value: any) => void
-engine.ready.callback = () => {
-    engine.js().then(() => {
-        // synchronous code here
-    }
-}
+await engine.ready.scene
+await engine.ready.camera
+// asynchronous code here
 ```
