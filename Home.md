@@ -9,7 +9,9 @@
 </h1>
 
 
-### [engine.add()](https://github.com/asanull/engine.js/wiki/engine.add)
-### [engine.getKey()](https://github.com/asanull/engine.js/wiki/engine.getkey)
-### [engine.load()](https://github.com/asanull/engine.js/wiki/engine.load)
-### [engine.object()](https://github.com/asanull/engine.js/wiki/engine.object)
+### [engine.add](https://github.com/asanull/engine.js/wiki/engine.add)
+### [engine.getKey](https://github.com/asanull/engine.js/wiki/engine.getkey)
+### [engine.load](https://github.com/asanull/engine.js/wiki/engine.load)
+### [engine.object](https://github.com/asanull/engine.js/wiki/engine.object)
+### [engine.ready](https://github.com/asanull/engine.js/wiki/engine.ready)
+### [engine.update](https://github.com/asanull/engine.js/wiki/engine.update)
